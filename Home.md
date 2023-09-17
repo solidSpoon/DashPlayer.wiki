@@ -1,1 +1,1 @@
-Welcome to the DashPlayer wiki!
+这里是 DashPlayer 的使用说明书。
